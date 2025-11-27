@@ -11,27 +11,27 @@
 
 <p align="center">
   <a href="https://laravel.com" target="_blank">
-    <img src="{{ asset('backend/dark/assets/images/Db.jpg') }}" 
+    <img src="{{ asset('public//images/Db.jpg') }}" 
          width="400" 
          alt="Laravel Logo">
   </a>
    <a href="https://laravel.com" target="_blank">
-    <img src="{{ asset('backend/dark/assets/images/login.jpg') }}" 
+    <img src="{{ asset('public/images/login.jpg') }}" 
          width="400" 
          alt="Laravel Logo">
   </a>
    <a href="https://laravel.com" target="_blank">
-    <img src="{{ asset('backend/dark/assets/images/1.jpg') }}" 
+    <img src="{{ asset('public/images/1.jpg') }}" 
          width="400" 
          alt="Laravel Logo">
   </a>
   <a href="https://laravel.com" target="_blank">
-    <img src="{{ asset('backend/dark/assets/images/2.jpg') }}" 
+    <img src="{{ asset('public/images/2.jpg') }}" 
          width="400" 
          alt="Laravel Logo">
   </a>
   <a href="https://laravel.com" target="_blank">
-    <img src="{{ asset('backend/dark/assets/images/3.jpg') }}" 
+    <img src="{{ asset('public/images/3.jpg') }}" 
          width="400" 
          alt="Laravel Logo">
   </a>
